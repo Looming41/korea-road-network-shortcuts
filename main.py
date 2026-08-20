@@ -148,6 +148,7 @@ print("=" * 60)
 
 COST_PER_KM_100M_WON = 557  # 억원/km, 도로공사 건설중 12개 노선 실제 사업비의 중앙값
 
+candidate_export = []  # webapp_data.json 저장용 (아래 Step 7)
 for i, c in enumerate(top_candidates, 1):
     a, b = c["road"]
     lat1, lon1 = CITIES[a]
@@ -175,3 +176,42 @@ for i, c in enumerate(top_candidates, 1):
     print(f"   예상 건설비: 약 {cost_100m_won:.0f}억원 (가정 단가 {COST_PER_KM_100M_WON}억원/km)")
     print(f"   교통수요 proxy(매개중심성): {demand_proxy:.4f}")
     print(f"   평균 경로길이 개선 효과(홉 수 기준): {c['improvement']:.4f}\n")
+
+    candidate_export.append({
+        "a": a, "b": b,
+        "new_road_km": round(new_road_km, 1),
+        "detour_km": round(current_detour_km, 1) if current_detour_km is not None else None,
+        "detour_min": round(current_detour_min) if current_detour_min is not None else None,
+        "cost_100m_won": round(cost_100m_won),
+        "demand_proxy": round(demand_proxy, 4),
+        "improvement": round(c["improvement"], 4),
+        "new_L": round(c["new_avg_path_length"], 3),
+    })
+
+# ============================================================
+# [Step 7] 웹 대시보드용 데이터 저장 (webapp_data.json)
+#   대시보드/보고서 아티팩트가 읽는 원본 데이터. main.py를 다시 돌릴 때마다
+#   최신 위상구조/후보 순위로 갱신됨 (예전에는 이 파일을 수동으로 만들었었음).
+# ============================================================
+webapp_data = {
+    "stats": {
+        "n_cities": G.number_of_nodes(),
+        "n_edges": G.number_of_edges(),
+        "avg_bacon": round(avg_bacon, 3),
+        "clustering": round(C, 4),
+        "sigma": round(sigma, 3) if isinstance(sigma, (int, float)) else None,
+    },
+    "cities": {
+        name: {"lat": lat, "lon": lon, "bacon_from_seoul": bn[name]}
+        for name, (lat, lon) in CITIES.items()
+    },
+    "edges": [
+        {"a": a, "b": b, "distance_km": round(G[a][b]["distance_km"], 1),
+         "duration_min": round(G[a][b]["duration_min"])}
+        for a, b in G.edges()
+    ],
+    "candidates": candidate_export,
+}
+with open("webapp_data.json", "w", encoding="utf-8") as f:
+    json.dump(webapp_data, f, ensure_ascii=False, indent=2)
+print("저장 완료: webapp_data.json")

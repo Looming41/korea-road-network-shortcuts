@@ -1,17 +1,4 @@
 {
-  "서울 - 인천": {
-    "distance_km": 31.7015,
-    "passthrough": [
-      [
-        "부천",
-        0.1
-      ],
-      [
-        "안양",
-        11.7
-      ]
-    ]
-  },
   "고양 - 서울": {
     "distance_km": 23.9791,
     "passthrough": []
@@ -123,23 +110,6 @@
     "distance_km": 21.317400000000003,
     "passthrough": []
   },
-  "대전 - 천안": {
-    "distance_km": 80.72510000000001,
-    "passthrough": [
-      [
-        "아산",
-        4.3
-      ],
-      [
-        "세종",
-        3.8
-      ],
-      [
-        "공주",
-        3.0
-      ]
-    ]
-  },
   "대전 - 청주": {
     "distance_km": 41.6425,
     "passthrough": [
@@ -243,31 +213,13 @@
       ]
     ]
   },
-  "순천 - 여수": {
-    "distance_km": 36.5486,
-    "passthrough": [
-      [
-        "광양",
-        6.3
-      ]
-    ]
-  },
   "광양 - 순천": {
     "distance_km": 10.3371,
     "passthrough": []
   },
-  "광주 - 논산": {
-    "distance_km": 140.62,
-    "passthrough": [
-      [
-        "전주",
-        10.1
-      ],
-      [
-        "익산",
-        10.7
-      ]
-    ]
+  "광주 - 전주": {
+    "distance_km": 105.8918,
+    "passthrough": []
   },
   "광주 - 나주": {
     "distance_km": 24.887,
@@ -294,14 +246,9 @@
     "distance_km": 46.1216,
     "passthrough": []
   },
-  "대구 - 상주": {
-    "distance_km": 89.7772,
-    "passthrough": [
-      [
-        "구미",
-        0.6
-      ]
-    ]
+  "구미 - 상주": {
+    "distance_km": 44.918800000000005,
+    "passthrough": []
   },
   "상주 - 청주": {
     "distance_km": 89.6038,
@@ -344,15 +291,6 @@
     "distance_km": 19.1564,
     "passthrough": []
   },
-  "부산 - 창원": {
-    "distance_km": 54.3861,
-    "passthrough": [
-      [
-        "김해",
-        4.6
-      ]
-    ]
-  },
   "진주 - 창원": {
     "distance_km": 77.2713,
     "passthrough": []
@@ -384,6 +322,44 @@
   },
   "거창 - 대구": {
     "distance_km": 76.32589999999999,
+    "passthrough": []
+  },
+  "부천 - 인천": {
+    "distance_km": 10.0342,
+    "passthrough": []
+  },
+  "김해 - 창원": {
+    "distance_km": 43.345699999999994,
+    "passthrough": []
+  },
+  "광양 - 여수": {
+    "distance_km": 37.6388,
+    "passthrough": [
+      [
+        "순천",
+        5.0
+      ]
+    ]
+  },
+  "공주 - 아산": {
+    "distance_km": 58.8898,
+    "passthrough": [
+      [
+        "천안",
+        4.2
+      ]
+    ]
+  },
+  "논산 - 익산": {
+    "distance_km": 37.3883,
+    "passthrough": []
+  },
+  "논산 - 대전": {
+    "distance_km": 36.317,
+    "passthrough": []
+  },
+  "용인 - 평택": {
+    "distance_km": 37.456,
     "passthrough": []
   }
 }

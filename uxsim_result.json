@@ -1,20 +1,20 @@
 {
   "baseline": {
-    "avg_travel_time": 3774.4469580284945,
-    "total_delay": 886572.9999999936
+    "avg_travel_time": 3743.2058879755305,
+    "total_delay": 487593.9999999919
   },
   "수원-논산": {
-    "avg_travel_time": 3865.8716730038022,
-    "total_delay": 618675.908021334,
-    "new_link_volume": 1295,
+    "avg_travel_time": 3798.107392701834,
+    "total_delay": 474372.84838181065,
+    "new_link_volume": 3595,
     "od_travel_time_before_sec": null,
     "od_travel_time_after_sec": null
   },
-  "천안-전주": {
-    "avg_travel_time": 3860.334126606378,
-    "total_delay": 806585.9708231402,
-    "new_link_volume": 1520,
-    "od_travel_time_before_sec": 11405.0,
-    "od_travel_time_after_sec": 4275.0
+  "수원-대전": {
+    "avg_travel_time": 3787.1723392252725,
+    "total_delay": 555242.0818532964,
+    "new_link_volume": 4885,
+    "od_travel_time_before_sec": 8475.625,
+    "od_travel_time_after_sec": 4300.0
   }
 }

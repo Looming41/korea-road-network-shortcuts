@@ -1,10 +1,10 @@
 {
   "stats": {
     "n_cities": 53,
-    "n_edges": 65,
-    "avg_bacon": 5.291,
-    "clustering": 0.0239,
-    "sigma": 1.228
+    "n_edges": 69,
+    "avg_bacon": 5.064,
+    "clustering": 0.0453,
+    "sigma": 1.726
   },
   "cities": {
     "서울": {
@@ -130,12 +130,12 @@
     "공주": {
       "lat": 36.47257,
       "lon": 127.09124,
-      "bacon_from_seoul": 6
+      "bacon_from_seoul": 5
     },
     "논산": {
       "lat": 36.2069077,
       "lon": 127.0928492,
-      "bacon_from_seoul": 7
+      "bacon_from_seoul": 6
     },
     "보령": {
       "lat": 36.3356813,
@@ -293,28 +293,10 @@
       "duration_min": 26
     },
     {
-      "a": "성남",
-      "b": "용인",
-      "distance_km": 21.5,
-      "duration_min": 23
-    },
-    {
       "a": "서울",
       "b": "안양",
       "distance_km": 24.6,
       "duration_min": 27
-    },
-    {
-      "a": "안양",
-      "b": "안산",
-      "distance_km": 25.9,
-      "duration_min": 26
-    },
-    {
-      "a": "안산",
-      "b": "수원",
-      "distance_km": 21.8,
-      "duration_min": 25
     },
     {
       "a": "서울",
@@ -329,6 +311,60 @@
       "duration_min": 60
     },
     {
+      "a": "서울",
+      "b": "춘천",
+      "distance_km": 97.4,
+      "duration_min": 86
+    },
+    {
+      "a": "인천",
+      "b": "부천",
+      "distance_km": 10.0,
+      "duration_min": 11
+    },
+    {
+      "a": "수원",
+      "b": "안산",
+      "distance_km": 21.8,
+      "duration_min": 25
+    },
+    {
+      "a": "수원",
+      "b": "평택",
+      "distance_km": 36.2,
+      "duration_min": 40
+    },
+    {
+      "a": "성남",
+      "b": "용인",
+      "distance_km": 21.5,
+      "duration_min": 23
+    },
+    {
+      "a": "용인",
+      "b": "평택",
+      "distance_km": 37.5,
+      "duration_min": 37
+    },
+    {
+      "a": "안산",
+      "b": "안양",
+      "distance_km": 25.9,
+      "duration_min": 26
+    },
+    {
+      "a": "평택",
+      "b": "천안",
+      "distance_km": 29.9,
+      "duration_min": 28
+    },
+    {
+      "a": "평택",
+      "b": "서산",
+      "distance_km": 78.6,
+      "duration_min": 71
+    },
+    {
       "a": "이천",
       "b": "여주",
       "distance_km": 20.4,
@@ -339,18 +375,6 @@
       "b": "원주",
       "distance_km": 34.8,
       "duration_min": 33
-    },
-    {
-      "a": "수원",
-      "b": "평택",
-      "distance_km": 36.2,
-      "duration_min": 40
-    },
-    {
-      "a": "평택",
-      "b": "천안",
-      "distance_km": 29.9,
-      "duration_min": 28
     },
     {
       "a": "천안",
@@ -365,14 +389,14 @@
       "duration_min": 50
     },
     {
-      "a": "세종",
-      "b": "대전",
-      "distance_km": 21.3,
-      "duration_min": 23
+      "a": "아산",
+      "b": "공주",
+      "distance_km": 58.9,
+      "duration_min": 51
     },
     {
-      "a": "대전",
-      "b": "청주",
+      "a": "청주",
+      "b": "대전",
       "distance_km": 41.6,
       "duration_min": 38
     },
@@ -389,10 +413,22 @@
       "duration_min": 70
     },
     {
+      "a": "청주",
+      "b": "상주",
+      "distance_km": 89.6,
+      "duration_min": 67
+    },
+    {
       "a": "충주",
       "b": "제천",
       "distance_km": 41.9,
       "duration_min": 44
+    },
+    {
+      "a": "충주",
+      "b": "원주",
+      "distance_km": 43.5,
+      "duration_min": 51
     },
     {
       "a": "제천",
@@ -407,22 +443,16 @@
       "duration_min": 75
     },
     {
-      "a": "충주",
+      "a": "제천",
       "b": "원주",
-      "distance_km": 43.5,
-      "duration_min": 51
+      "distance_km": 39.5,
+      "duration_min": 37
     },
     {
       "a": "원주",
       "b": "춘천",
       "distance_km": 83.0,
       "duration_min": 73
-    },
-    {
-      "a": "서울",
-      "b": "춘천",
-      "distance_km": 97.4,
-      "duration_min": 86
     },
     {
       "a": "원주",
@@ -437,16 +467,28 @@
       "duration_min": 64
     },
     {
-      "a": "원주",
-      "b": "제천",
-      "distance_km": 39.5,
-      "duration_min": 37
+      "a": "대전",
+      "b": "세종",
+      "distance_km": 21.3,
+      "duration_min": 23
     },
     {
       "a": "대전",
       "b": "공주",
       "distance_km": 44.0,
       "duration_min": 41
+    },
+    {
+      "a": "대전",
+      "b": "구미",
+      "distance_km": 104.3,
+      "duration_min": 84
+    },
+    {
+      "a": "대전",
+      "b": "논산",
+      "distance_km": 36.3,
+      "duration_min": 38
     },
     {
       "a": "공주",
@@ -461,20 +503,14 @@
       "duration_min": 47
     },
     {
-      "a": "전주",
+      "a": "논산",
       "b": "익산",
-      "distance_km": 28.8,
-      "duration_min": 31
+      "distance_km": 37.4,
+      "duration_min": 43
     },
     {
-      "a": "익산",
+      "a": "보령",
       "b": "군산",
-      "distance_km": 21.5,
-      "duration_min": 22
-    },
-    {
-      "a": "군산",
-      "b": "보령",
       "distance_km": 60.5,
       "duration_min": 48
     },
@@ -485,10 +521,10 @@
       "duration_min": 57
     },
     {
-      "a": "서산",
-      "b": "평택",
-      "distance_km": 78.6,
-      "duration_min": 71
+      "a": "전주",
+      "b": "익산",
+      "distance_km": 28.8,
+      "duration_min": 31
     },
     {
       "a": "전주",
@@ -497,22 +533,28 @@
       "duration_min": 52
     },
     {
+      "a": "전주",
+      "b": "광주",
+      "distance_km": 105.9,
+      "duration_min": 88
+    },
+    {
+      "a": "전주",
+      "b": "거창",
+      "distance_km": 96.3,
+      "duration_min": 83
+    },
+    {
+      "a": "군산",
+      "b": "익산",
+      "distance_km": 21.5,
+      "duration_min": 22
+    },
+    {
       "a": "남원",
       "b": "순천",
       "distance_km": 64.9,
       "duration_min": 53
-    },
-    {
-      "a": "순천",
-      "b": "광양",
-      "distance_km": 10.3,
-      "duration_min": 12
-    },
-    {
-      "a": "광주",
-      "b": "전주",
-      "distance_km": 105.9,
-      "duration_min": 88
     },
     {
       "a": "광주",
@@ -521,40 +563,40 @@
       "duration_min": 26
     },
     {
-      "a": "나주",
-      "b": "목포",
-      "distance_km": 44.2,
-      "duration_min": 50
-    },
-    {
       "a": "광주",
       "b": "순천",
       "distance_km": 93.8,
       "duration_min": 76
     },
     {
-      "a": "대전",
-      "b": "구미",
-      "distance_km": 104.3,
-      "duration_min": 84
+      "a": "목포",
+      "b": "나주",
+      "distance_km": 44.2,
+      "duration_min": 50
     },
     {
-      "a": "구미",
-      "b": "대구",
+      "a": "여수",
+      "b": "광양",
+      "distance_km": 37.6,
+      "duration_min": 36
+    },
+    {
+      "a": "순천",
+      "b": "광양",
+      "distance_km": 10.3,
+      "duration_min": 12
+    },
+    {
+      "a": "순천",
+      "b": "진주",
+      "distance_km": 72.6,
+      "duration_min": 65
+    },
+    {
+      "a": "대구",
+      "b": "구미",
       "distance_km": 46.1,
       "duration_min": 42
-    },
-    {
-      "a": "구미",
-      "b": "상주",
-      "distance_km": 44.9,
-      "duration_min": 41
-    },
-    {
-      "a": "상주",
-      "b": "청주",
-      "distance_km": 89.6,
-      "duration_min": 67
     },
     {
       "a": "대구",
@@ -563,20 +605,38 @@
       "duration_min": 82
     },
     {
-      "a": "안동",
-      "b": "영주",
-      "distance_km": 35.0,
-      "duration_min": 30
-    },
-    {
       "a": "대구",
       "b": "경주",
       "distance_km": 75.5,
       "duration_min": 64
     },
     {
-      "a": "경주",
-      "b": "포항",
+      "a": "대구",
+      "b": "부산",
+      "distance_km": 106.6,
+      "duration_min": 82
+    },
+    {
+      "a": "대구",
+      "b": "거창",
+      "distance_km": 76.3,
+      "duration_min": 65
+    },
+    {
+      "a": "구미",
+      "b": "상주",
+      "distance_km": 44.9,
+      "duration_min": 41
+    },
+    {
+      "a": "안동",
+      "b": "영주",
+      "distance_km": 35.0,
+      "duration_min": 30
+    },
+    {
+      "a": "포항",
+      "b": "경주",
       "distance_km": 35.8,
       "duration_min": 33
     },
@@ -593,12 +653,6 @@
       "duration_min": 46
     },
     {
-      "a": "대구",
-      "b": "부산",
-      "distance_km": 106.6,
-      "duration_min": 82
-    },
-    {
       "a": "부산",
       "b": "김해",
       "distance_km": 19.2,
@@ -611,22 +665,16 @@
       "duration_min": 65
     },
     {
+      "a": "창원",
+      "b": "김해",
+      "distance_km": 43.3,
+      "duration_min": 43
+    },
+    {
       "a": "진주",
       "b": "통영",
       "distance_km": 52.1,
       "duration_min": 49
-    },
-    {
-      "a": "통영",
-      "b": "거제",
-      "distance_km": 25.0,
-      "duration_min": 26
-    },
-    {
-      "a": "진주",
-      "b": "순천",
-      "distance_km": 72.6,
-      "duration_min": 65
     },
     {
       "a": "진주",
@@ -635,34 +683,10 @@
       "duration_min": 77
     },
     {
-      "a": "거창",
-      "b": "전주",
-      "distance_km": 96.3,
-      "duration_min": 83
-    },
-    {
-      "a": "거창",
-      "b": "대구",
-      "distance_km": 76.3,
-      "duration_min": 65
-    },
-    {
-      "a": "부천",
-      "b": "인천",
-      "distance_km": 10.0,
-      "duration_min": 11
-    },
-    {
-      "a": "김해",
-      "b": "창원",
-      "distance_km": 43.3,
-      "duration_min": 43
-    },
-    {
-      "a": "광양",
-      "b": "여수",
-      "distance_km": 37.6,
-      "duration_min": 36
+      "a": "통영",
+      "b": "거제",
+      "distance_km": 25.0,
+      "duration_min": 26
     }
   ],
   "candidates": [
@@ -672,47 +696,10 @@
       "new_road_km": 118.0,
       "detour_km": 132.2,
       "detour_min": 100,
-      "saved_km": 14.2,
       "cost_100m_won": 65746,
-      "demand_proxy": 0.1444,
-      "improvement": 0.5639,
-      "new_L": 4.727
-    },
-    {
-      "a": "천안",
-      "b": "전주",
-      "new_road_km": 106.8,
-      "detour_km": 122.0,
-      "detour_min": 95,
-      "saved_km": 15.2,
-      "cost_100m_won": 59477,
-      "demand_proxy": 0.1524,
-      "improvement": 0.4753,
-      "new_L": 4.816
-    },
-    {
-      "a": "청주",
-      "b": "전주",
-      "new_road_km": 91.0,
-      "detour_km": 115.8,
-      "detour_min": 95,
-      "saved_km": 24.8,
-      "cost_100m_won": 50685,
-      "demand_proxy": 0.2402,
-      "improvement": 0.4325,
-      "new_L": 4.858
-    },
-    {
-      "a": "수원",
-      "b": "공주",
-      "new_road_km": 88.6,
-      "detour_km": 112.1,
-      "detour_min": 87,
-      "saved_km": 23.6,
-      "cost_100m_won": 49338,
-      "demand_proxy": 0.2003,
-      "improvement": 0.426,
-      "new_L": 4.865
+      "demand_proxy": 0.1081,
+      "improvement": 0.5022,
+      "new_L": 4.562
     },
     {
       "a": "수원",
@@ -720,11 +707,43 @@
       "new_road_km": 107.5,
       "detour_km": 133.6,
       "detour_min": 104,
-      "saved_km": 26.1,
       "cost_100m_won": 59865,
-      "demand_proxy": 0.1502,
-      "improvement": 0.4202,
-      "new_L": 4.871
+      "demand_proxy": 0.1219,
+      "improvement": 0.4499,
+      "new_L": 4.614
+    },
+    {
+      "a": "성남",
+      "b": "대전",
+      "new_road_km": 118.4,
+      "detour_km": 147.3,
+      "detour_min": 110,
+      "cost_100m_won": 65973,
+      "demand_proxy": 0.119,
+      "improvement": 0.4086,
+      "new_L": 4.655
+    },
+    {
+      "a": "이천",
+      "b": "대전",
+      "new_road_km": 101.8,
+      "detour_km": 114.6,
+      "detour_min": 91,
+      "cost_100m_won": 56714,
+      "demand_proxy": 0.1103,
+      "improvement": 0.4035,
+      "new_L": 4.66
+    },
+    {
+      "a": "평택",
+      "b": "논산",
+      "new_road_km": 87.2,
+      "detour_km": 103.1,
+      "detour_min": 78,
+      "cost_100m_won": 48554,
+      "demand_proxy": 0.1328,
+      "improvement": 0.4013,
+      "new_L": 4.663
     }
   ]
 }

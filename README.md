@@ -8,7 +8,18 @@ python3 -m venv venv
 ./venv/bin/python validate_topology.py
 ./venv/bin/python main.py            # 핵심 분석 실행
 ./venv/bin/python uxsim_test.py      # 동적 교통 시뮬레이션 검증
+./venv/bin/python uxsim_animate.py   # 시뮬레이션을 움직이는 GIF로 저장 (out_animations/)
+./venv/bin/python uxsim_live.py      # 시뮬레이션이 계산되는 동안 실시간으로 화면에 보기
 ```
+
+`uxsim_animate.py`와 `uxsim_live.py`는 둘 다 UXsim의 실제 도로망 좌표를 그대로 써서
+차량이 도로 위를 움직이는 모습을 보여준다. 차이는:
+
+- `uxsim_animate.py` — 시뮬레이션을 다 계산한 뒤 UXsim 내장 기능(`network_fancy`)으로
+  움직이는 GIF 파일을 만든다. 발표 자료에 넣거나 나중에 다시 돌려보기 좋음.
+- `uxsim_live.py` — 계산과 동시에 matplotlib 창에 실시간으로 그려서 보여준다
+  (UXsim에는 이 기능이 없어서 짧은 시간 단위로 나눠 계산 + 다시 그리기를 반복하는
+  방식으로 직접 구현). "지금 컴퓨터가 계산하는 걸 그 자리에서 보고 싶을 때" 사용.
 
 ## 데이터 출처
 

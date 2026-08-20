@@ -64,7 +64,8 @@ def haversine_km(a, b):
     return 2 * R * math.asin(math.sqrt(h))
 
 
-def build_world(extra_edges=None, name="scenario", tmax=21600, seed=42):
+def build_world(extra_edges=None, name="scenario", tmax=21600, seed=42,
+                 probe_od=None, probe_volume=0):
     extra_edges = extra_edges or []
     W = World(name=name, deltan=5, tmax=tmax, print_mode=0, show_mode=0, random_seed=seed)
     for city in CITIES:
@@ -112,6 +113,14 @@ def build_world(extra_edges=None, name="scenario", tmax=21600, seed=42):
             continue
         W.adddemand(a, b, 0, 7200, volume=vol)
         W.adddemand(b, a, 0, 7200, volume=vol)
+
+    # 관측용 차량: 중력모형상 자연 수요가 거의 없는 도시쌍(예: 수원-논산)은
+    # 표본이 0대라 신설 전/후 통행시간을 비교할 수 없는 문제가 있어, 비교하려는
+    # 도시쌍에는 별도로 일정 대수를 직접 투입해 모든 후보를 동일 조건으로 잴 수 있게 함.
+    if probe_od and probe_volume > 0:
+        pa, pb = probe_od
+        W.adddemand(pa, pb, 0, 3600, volume=probe_volume)
+        W.adddemand(pb, pa, 0, 3600, volume=probe_volume)
 
     return W
 

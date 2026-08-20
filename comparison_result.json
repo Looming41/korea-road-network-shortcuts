@@ -1,0 +1,148 @@
+[
+  {
+    "route": "수원-논산",
+    "real_osrm_min": 100,
+    "sim_before_min": 157.91666666666666,
+    "sim_after_min": 78.75,
+    "network_total_delay_before": 407878.9999999913,
+    "network_total_delay_after": 551122.8945805785,
+    "new_road_delay_ratio": 1.0001664022231853,
+    "new_road_volume": 4190,
+    "adjacent_links": [
+      {
+        "link": "안산-수원",
+        "delay_ratio_before": 1.0008357110803174,
+        "delay_ratio_after": 1.0007722726019828
+      },
+      {
+        "link": "서울-수원",
+        "delay_ratio_before": 1.000760588166605,
+        "delay_ratio_after": 1.000719323939912
+      },
+      {
+        "link": "수원-평택",
+        "delay_ratio_before": 0.999927407227677,
+        "delay_ratio_after": 0.9997260502763371
+      },
+      {
+        "link": "공주-논산",
+        "delay_ratio_before": 1.000176636656913,
+        "delay_ratio_after": 1.0002777461113643
+      },
+      {
+        "link": "논산-전주",
+        "delay_ratio_before": 1.0001790954796401,
+        "delay_ratio_after": 1.0001754409864239
+      },
+      {
+        "link": "논산-익산",
+        "delay_ratio_before": 1.0000888335994131,
+        "delay_ratio_after": 0.9999875132975272
+      },
+      {
+        "link": "대전-논산",
+        "delay_ratio_before": 0.9999647388474373,
+        "delay_ratio_after": 1.0002106337019727
+      }
+    ]
+  },
+  {
+    "route": "수원-대전",
+    "real_osrm_min": 104,
+    "sim_before_min": 141.25857843137254,
+    "sim_after_min": 71.66666666666667,
+    "network_total_delay_before": 473373.999999993,
+    "network_total_delay_after": 524868.6158565796,
+    "new_road_delay_ratio": 1.000176641782279,
+    "new_road_volume": 5485,
+    "adjacent_links": [
+      {
+        "link": "안산-수원",
+        "delay_ratio_before": 1.000861125643442,
+        "delay_ratio_after": 1.0003765646126088
+      },
+      {
+        "link": "서울-수원",
+        "delay_ratio_before": 1.0007481412273067,
+        "delay_ratio_after": 1.0010693016438574
+      },
+      {
+        "link": "수원-평택",
+        "delay_ratio_before": 0.9998714852055958,
+        "delay_ratio_after": 1.0002304280515135
+      },
+      {
+        "link": "세종-대전",
+        "delay_ratio_before": 1.0008261746306424,
+        "delay_ratio_after": 1.0007432670977139
+      },
+      {
+        "link": "대전-청주",
+        "delay_ratio_before": 1.0004394955440372,
+        "delay_ratio_after": 1.0006408903302846
+      },
+      {
+        "link": "대전-공주",
+        "delay_ratio_before": 1.0004634085389805,
+        "delay_ratio_after": 1.0008462294409324
+      },
+      {
+        "link": "대전-구미",
+        "delay_ratio_before": 1.000272449052423,
+        "delay_ratio_after": 1.0002490922851077
+      },
+      {
+        "link": "대전-논산",
+        "delay_ratio_before": 0.9998671432777997,
+        "delay_ratio_after": 1.0003325222922108
+      }
+    ]
+  },
+  {
+    "route": "성남-대전",
+    "real_osrm_min": 110,
+    "sim_before_min": 161.94615384615383,
+    "sim_after_min": 79.0025641025641,
+    "network_total_delay_before": 488803.99999999185,
+    "network_total_delay_after": 422159.7893645035,
+    "new_road_delay_ratio": 1.0000178146615275,
+    "new_road_volume": 5305,
+    "adjacent_links": [
+      {
+        "link": "서울-성남",
+        "delay_ratio_before": 1.0007139077732172,
+        "delay_ratio_after": 1.0007862332067692
+      },
+      {
+        "link": "성남-용인",
+        "delay_ratio_before": 1.0016240385385617,
+        "delay_ratio_after": 1.001498550203492
+      },
+      {
+        "link": "세종-대전",
+        "delay_ratio_before": 1.000824450730194,
+        "delay_ratio_after": 1.0008643579184515
+      },
+      {
+        "link": "대전-청주",
+        "delay_ratio_before": 1.0004394955440372,
+        "delay_ratio_after": 1.000586982163595
+      },
+      {
+        "link": "대전-공주",
+        "delay_ratio_before": 1.0004634085389805,
+        "delay_ratio_after": 1.0008656641395866
+      },
+      {
+        "link": "대전-구미",
+        "delay_ratio_before": 1.0002706616520085,
+        "delay_ratio_after": 1.0002943858780022
+      },
+      {
+        "link": "대전-논산",
+        "delay_ratio_before": 0.9999647388474373,
+        "delay_ratio_after": 1.0001032493210873
+      }
+    ]
+  }
+]
