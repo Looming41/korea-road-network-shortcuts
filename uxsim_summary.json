@@ -1,0 +1,23 @@
+{
+  "baseline_avg_min": 62.9,
+  "scenarios": [
+    {
+      "route": "천안 – 전주",
+      "od_before_min": 190.1,
+      "od_after_min": 71.2,
+      "reduction_pct": 63,
+      "link_volume": 1520,
+      "network_avg_min": 64.3,
+      "sample_note": "직접 OD 표본 충분"
+    },
+    {
+      "route": "수원 – 논산 (경유: 서울→논산)",
+      "od_before_min": 251.0,
+      "od_after_min": 118.5,
+      "reduction_pct": 53,
+      "link_volume": 1295,
+      "network_avg_min": 64.4,
+      "sample_note": "서울→논산 대체 표본 (n=3, 참고용)"
+    }
+  ]
+}

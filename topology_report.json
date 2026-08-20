@@ -1,0 +1,389 @@
+{
+  "서울 - 인천": {
+    "distance_km": 31.7015,
+    "passthrough": [
+      [
+        "부천",
+        0.1
+      ],
+      [
+        "안양",
+        11.7
+      ]
+    ]
+  },
+  "고양 - 서울": {
+    "distance_km": 23.9791,
+    "passthrough": []
+  },
+  "부천 - 서울": {
+    "distance_km": 21.773400000000002,
+    "passthrough": [
+      [
+        "인천",
+        7.5
+      ],
+      [
+        "안양",
+        11.7
+      ]
+    ]
+  },
+  "서울 - 성남": {
+    "distance_km": 26.157700000000002,
+    "passthrough": []
+  },
+  "성남 - 용인": {
+    "distance_km": 21.549,
+    "passthrough": []
+  },
+  "서울 - 안양": {
+    "distance_km": 24.592299999999998,
+    "passthrough": [
+      [
+        "부천",
+        11.8
+      ]
+    ]
+  },
+  "안산 - 안양": {
+    "distance_km": 25.906,
+    "passthrough": [
+      [
+        "부천",
+        11.8
+      ]
+    ]
+  },
+  "수원 - 안산": {
+    "distance_km": 21.750799999999998,
+    "passthrough": [
+      [
+        "안양",
+        11.3
+      ]
+    ]
+  },
+  "서울 - 수원": {
+    "distance_km": 41.291599999999995,
+    "passthrough": [
+      [
+        "성남",
+        10.3
+      ],
+      [
+        "안양",
+        6.2
+      ]
+    ]
+  },
+  "서울 - 이천": {
+    "distance_km": 68.08919999999999,
+    "passthrough": []
+  },
+  "여주 - 이천": {
+    "distance_km": 20.407700000000002,
+    "passthrough": []
+  },
+  "여주 - 원주": {
+    "distance_km": 34.796099999999996,
+    "passthrough": []
+  },
+  "수원 - 평택": {
+    "distance_km": 36.173199999999994,
+    "passthrough": []
+  },
+  "천안 - 평택": {
+    "distance_km": 29.8777,
+    "passthrough": [
+      [
+        "아산",
+        4.3
+      ]
+    ]
+  },
+  "아산 - 천안": {
+    "distance_km": 6.198300000000001,
+    "passthrough": []
+  },
+  "세종 - 천안": {
+    "distance_km": 54.1569,
+    "passthrough": [
+      [
+        "아산",
+        3.8
+      ],
+      [
+        "청주",
+        9.4
+      ]
+    ]
+  },
+  "대전 - 세종": {
+    "distance_km": 21.317400000000003,
+    "passthrough": []
+  },
+  "대전 - 천안": {
+    "distance_km": 80.72510000000001,
+    "passthrough": [
+      [
+        "아산",
+        4.3
+      ],
+      [
+        "세종",
+        3.8
+      ],
+      [
+        "공주",
+        3.0
+      ]
+    ]
+  },
+  "대전 - 청주": {
+    "distance_km": 41.6425,
+    "passthrough": [
+      [
+        "세종",
+        11.5
+      ]
+    ]
+  },
+  "세종 - 청주": {
+    "distance_km": 27.5338,
+    "passthrough": []
+  },
+  "청주 - 충주": {
+    "distance_km": 71.0905,
+    "passthrough": []
+  },
+  "제천 - 충주": {
+    "distance_km": 41.9174,
+    "passthrough": []
+  },
+  "영주 - 제천": {
+    "distance_km": 66.85589999999999,
+    "passthrough": []
+  },
+  "제천 - 태백": {
+    "distance_km": 91.48610000000001,
+    "passthrough": []
+  },
+  "원주 - 충주": {
+    "distance_km": 43.530699999999996,
+    "passthrough": []
+  },
+  "원주 - 춘천": {
+    "distance_km": 82.9501,
+    "passthrough": []
+  },
+  "서울 - 춘천": {
+    "distance_km": 97.42,
+    "passthrough": []
+  },
+  "강릉 - 원주": {
+    "distance_km": 128.33589999999998,
+    "passthrough": []
+  },
+  "강릉 - 속초": {
+    "distance_km": 73.14739999999999,
+    "passthrough": []
+  },
+  "원주 - 제천": {
+    "distance_km": 39.475300000000004,
+    "passthrough": []
+  },
+  "공주 - 대전": {
+    "distance_km": 44.0368,
+    "passthrough": [
+      [
+        "세종",
+        8.6
+      ]
+    ]
+  },
+  "공주 - 논산": {
+    "distance_km": 37.590199999999996,
+    "passthrough": []
+  },
+  "논산 - 전주": {
+    "distance_km": 52.9966,
+    "passthrough": []
+  },
+  "익산 - 전주": {
+    "distance_km": 28.794700000000002,
+    "passthrough": []
+  },
+  "군산 - 익산": {
+    "distance_km": 21.4995,
+    "passthrough": []
+  },
+  "군산 - 보령": {
+    "distance_km": 60.5092,
+    "passthrough": []
+  },
+  "보령 - 서산": {
+    "distance_km": 64.8667,
+    "passthrough": []
+  },
+  "서산 - 평택": {
+    "distance_km": 78.6407,
+    "passthrough": []
+  },
+  "남원 - 전주": {
+    "distance_km": 60.3339,
+    "passthrough": []
+  },
+  "남원 - 순천": {
+    "distance_km": 64.9273,
+    "passthrough": [
+      [
+        "광양",
+        3.1
+      ]
+    ]
+  },
+  "순천 - 여수": {
+    "distance_km": 36.5486,
+    "passthrough": [
+      [
+        "광양",
+        6.3
+      ]
+    ]
+  },
+  "광양 - 순천": {
+    "distance_km": 10.3371,
+    "passthrough": []
+  },
+  "광주 - 논산": {
+    "distance_km": 140.62,
+    "passthrough": [
+      [
+        "전주",
+        10.1
+      ],
+      [
+        "익산",
+        10.7
+      ]
+    ]
+  },
+  "광주 - 나주": {
+    "distance_km": 24.887,
+    "passthrough": []
+  },
+  "나주 - 목포": {
+    "distance_km": 44.1501,
+    "passthrough": []
+  },
+  "광주 - 순천": {
+    "distance_km": 93.7529,
+    "passthrough": [
+      [
+        "광양",
+        7.6
+      ]
+    ]
+  },
+  "구미 - 대전": {
+    "distance_km": 104.29889999999999,
+    "passthrough": []
+  },
+  "구미 - 대구": {
+    "distance_km": 46.1216,
+    "passthrough": []
+  },
+  "대구 - 상주": {
+    "distance_km": 89.7772,
+    "passthrough": [
+      [
+        "구미",
+        0.6
+      ]
+    ]
+  },
+  "상주 - 청주": {
+    "distance_km": 89.6038,
+    "passthrough": []
+  },
+  "대구 - 안동": {
+    "distance_km": 98.98360000000001,
+    "passthrough": []
+  },
+  "안동 - 영주": {
+    "distance_km": 35.022800000000004,
+    "passthrough": []
+  },
+  "경주 - 대구": {
+    "distance_km": 75.50089999999999,
+    "passthrough": []
+  },
+  "경주 - 포항": {
+    "distance_km": 35.8299,
+    "passthrough": []
+  },
+  "경주 - 울산": {
+    "distance_km": 45.0781,
+    "passthrough": []
+  },
+  "부산 - 울산": {
+    "distance_km": 50.4041,
+    "passthrough": []
+  },
+  "대구 - 부산": {
+    "distance_km": 106.59710000000001,
+    "passthrough": [
+      [
+        "김해",
+        5.4
+      ]
+    ]
+  },
+  "김해 - 부산": {
+    "distance_km": 19.1564,
+    "passthrough": []
+  },
+  "부산 - 창원": {
+    "distance_km": 54.3861,
+    "passthrough": [
+      [
+        "김해",
+        4.6
+      ]
+    ]
+  },
+  "진주 - 창원": {
+    "distance_km": 77.2713,
+    "passthrough": []
+  },
+  "진주 - 통영": {
+    "distance_km": 52.1247,
+    "passthrough": []
+  },
+  "거제 - 통영": {
+    "distance_km": 25.0194,
+    "passthrough": []
+  },
+  "순천 - 진주": {
+    "distance_km": 72.5886,
+    "passthrough": [
+      [
+        "광양",
+        1.1
+      ]
+    ]
+  },
+  "거창 - 진주": {
+    "distance_km": 92.20410000000001,
+    "passthrough": []
+  },
+  "거창 - 전주": {
+    "distance_km": 96.2505,
+    "passthrough": []
+  },
+  "거창 - 대구": {
+    "distance_km": 76.32589999999999,
+    "passthrough": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "avg_travel_time": 3774.4469580284945,
+    "total_delay": 886572.9999999936
+  },
+  "수원-논산": {
+    "avg_travel_time": 3865.8716730038022,
+    "total_delay": 618675.908021334,
+    "new_link_volume": 1295,
+    "od_travel_time_before_sec": null,
+    "od_travel_time_after_sec": null
+  },
+  "천안-전주": {
+    "avg_travel_time": 3860.334126606378,
+    "total_delay": 806585.9708231402,
+    "new_link_volume": 1520,
+    "od_travel_time_before_sec": 11405.0,
+    "od_travel_time_after_sec": 4275.0
+  }
+}

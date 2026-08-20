@@ -1,0 +1,6 @@
+networkx
+numpy
+osmnx
+requests
+uxsim
+matplotlib
